@@ -24,9 +24,9 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/tushar-alt/summarizeai.git"
+    "url": "git+https://github.com/tushar-alt/summarize-ai.git"
   },
-  "homepage": "https://github.com/tushar-alt/summarizeai#readme",
+  "homepage": "https://github.com/tushar-alt/summarize-ai#readme",
   "engines": {
     "node": ">=18.0.0"
   },
